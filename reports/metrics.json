@@ -1,0 +1,210 @@
+{
+  "dataset": {
+    "n_rows": 15000,
+    "n_train": 12000,
+    "n_test": 3000,
+    "churn_rate": 0.12946666666666667
+  },
+  "business_assumptions_cop": {
+    "campaign_cost": 50000,
+    "customer_value": 1200000,
+    "retention_success_rate": 0.3
+  },
+  "cv_results": {
+    "LogisticRegression": {
+      "roc_auc_mean": 0.7273576380205615,
+      "roc_auc_std": 0.011393198937508776,
+      "pr_auc_mean": 0.2967500343590103,
+      "pr_auc_std": 0.020929784821080835,
+      "f1_mean": 0.33705495633186394
+    },
+    "RandomForest": {
+      "roc_auc_mean": 0.7145440604786296,
+      "roc_auc_std": 0.01015994801345095,
+      "pr_auc_mean": 0.2767301546938387,
+      "pr_auc_std": 0.019602999597406957,
+      "f1_mean": 0.3368263447446888
+    },
+    "HistGradientBoosting": {
+      "roc_auc_mean": 0.7011168101444785,
+      "roc_auc_std": 0.0098939928022238,
+      "pr_auc_mean": 0.2744589418805657,
+      "pr_auc_std": 0.021736781607869394,
+      "f1_mean": 0.32413348685709376
+    }
+  },
+  "test_comparison_threshold_0_50": {
+    "LogisticRegression": {
+      "threshold": 0.5,
+      "roc_auc": 0.6998054182914699,
+      "pr_auc": 0.2570283701471558,
+      "precision": 0.21928327645051193,
+      "recall": 0.6623711340206185,
+      "f1": 0.3294871794871795,
+      "contacted_pct": 0.39066666666666666,
+      "net_benefit_cop": 33920000.0,
+      "net_benefit_per_customer_cop": 11306.666666666666,
+      "confusion_matrix": [
+        [
+          1697,
+          915
+        ],
+        [
+          131,
+          257
+        ]
+      ]
+    },
+    "RandomForest": {
+      "threshold": 0.5,
+      "roc_auc": 0.6798420454366051,
+      "pr_auc": 0.23914106433398416,
+      "precision": 0.21818181818181817,
+      "recall": 0.4948453608247423,
+      "f1": 0.3028391167192429,
+      "contacted_pct": 0.29333333333333333,
+      "net_benefit_cop": 25120000.0,
+      "net_benefit_per_customer_cop": 8373.333333333334,
+      "confusion_matrix": [
+        [
+          1924,
+          688
+        ],
+        [
+          196,
+          192
+        ]
+      ]
+    },
+    "HistGradientBoosting": {
+      "threshold": 0.5,
+      "roc_auc": 0.6864141117127927,
+      "pr_auc": 0.23975253680601866,
+      "precision": 0.2192046556741028,
+      "recall": 0.5824742268041238,
+      "f1": 0.31853417899929526,
+      "contacted_pct": 0.3436666666666667,
+      "net_benefit_cop": 29810000.0,
+      "net_benefit_per_customer_cop": 9936.666666666666,
+      "confusion_matrix": [
+        [
+          1807,
+          805
+        ],
+        [
+          162,
+          226
+        ]
+      ]
+    }
+  },
+  "selected_model": {
+    "name": "LogisticRegression",
+    "selection_criterion": "cv_pr_auc_mean",
+    "optimal_threshold": 0.52,
+    "test_at_0_50": {
+      "threshold": 0.5,
+      "roc_auc": 0.6998054182914699,
+      "pr_auc": 0.2570283701471558,
+      "precision": 0.21928327645051193,
+      "recall": 0.6623711340206185,
+      "f1": 0.3294871794871795,
+      "contacted_pct": 0.39066666666666666,
+      "net_benefit_cop": 33920000.0,
+      "net_benefit_per_customer_cop": 11306.666666666666,
+      "confusion_matrix": [
+        [
+          1697,
+          915
+        ],
+        [
+          131,
+          257
+        ]
+      ]
+    },
+    "test_at_optimal_threshold": {
+      "threshold": 0.52,
+      "roc_auc": 0.6998054182914699,
+      "pr_auc": 0.2570283701471558,
+      "precision": 0.2213953488372093,
+      "recall": 0.6134020618556701,
+      "f1": 0.3253588516746411,
+      "contacted_pct": 0.35833333333333334,
+      "net_benefit_cop": 31930000.0,
+      "net_benefit_per_customer_cop": 10643.333333333334,
+      "confusion_matrix": [
+        [
+          1775,
+          837
+        ],
+        [
+          150,
+          238
+        ]
+      ]
+    }
+  },
+  "permutation_importance": [
+    {
+      "feature": "is_active_member",
+      "importance_mean": 0.04742228572330711,
+      "importance_std": 0.009225670194916463
+    },
+    {
+      "feature": "complaints_12m",
+      "importance_mean": 0.0344887197865521,
+      "importance_std": 0.005159803864054912
+    },
+    {
+      "feature": "num_products",
+      "importance_mean": 0.03338349173521095,
+      "importance_std": 0.008294971529731196
+    },
+    {
+      "feature": "digital_usage_days",
+      "importance_mean": 0.02839925956331596,
+      "importance_std": 0.006480846848826059
+    },
+    {
+      "feature": "tenure_months",
+      "importance_mean": 0.013060063781752684,
+      "importance_std": 0.002887151406598829
+    },
+    {
+      "feature": "age",
+      "importance_mean": 0.006443298969072109,
+      "importance_std": 0.0029479777732180404
+    },
+    {
+      "feature": "has_credit_card",
+      "importance_mean": 0.005307285170742471,
+      "importance_std": 0.0034429910759149487
+    },
+    {
+      "feature": "city",
+      "importance_mean": 0.003716589570736106,
+      "importance_std": 0.0017670689468498794
+    },
+    {
+      "feature": "balance",
+      "importance_mean": 0.0034326107892201697,
+      "importance_std": 0.002295139636194951
+    },
+    {
+      "feature": "transactions_3m",
+      "importance_mean": 0.0027403261710424063,
+      "importance_std": 0.0016246839580689684
+    },
+    {
+      "feature": "credit_card_tx_month",
+      "importance_mean": 0.0011543668398035557,
+      "importance_std": 0.0011313672218074464
+    },
+    {
+      "feature": "monthly_income",
+      "importance_mean": -0.0017660362166685873,
+      "importance_std": 0.0005350437181687452
+    }
+  ]
+}

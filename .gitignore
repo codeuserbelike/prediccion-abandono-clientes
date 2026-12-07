@@ -1,0 +1,25 @@
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datos generados y artefactos locales (reproducibles)
+# Nota: descomentar si no se quieren subir al repo; aquí dejamos fuera datos crudos
+# y modelos pesados, pero mantenemos las figuras y métricas para el README.
+data/raw/*.csv
+data/processed/*.csv
+models/*.joblib
+
+# Tests y herramientas
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
