@@ -28,4 +28,4 @@ jobs:
           python -m src.train
 
       - name: Run unit tests
-        run: pytest -v
+        run: python -m pytest -v
