@@ -1,4 +1,6 @@
-# Predicción de Abandono de Clientes Bancarios (Churn)
+﻿# Predicción de Abandono de Clientes Bancarios (Churn)
+
+[![CI](https://github.com/codeuserbelike/prediccion-abandono-clientes/actions/workflows/ci.yml/badge.svg)](https://github.com/codeuserbelike/prediccion-abandono-clientes/actions/workflows/ci.yml)
 
 Proyecto de ciencia de datos de extremo a extremo para predecir el riesgo de abandono (*churn*) en una cartera bancaria y priorizar campañas de retención según su retorno económico esperado, estructurado bajo la metodología **CRISP-DM**.
 
@@ -135,3 +137,4 @@ prediccion-abandono-clientes/
 - **Datos sintéticos:** Aunque simulan relaciones plausibles, las tasas y coeficientes son ilustrativos y no sustituyen la calibración sobre datos históricos reales.
 - **Validación temporal:** En producción, la partición debe respetar el orden temporal (*out-of-time validation*) para evitar fugas por estacionalidad.
 - **Próximos pasos:** Incorporar calibración de probabilidades (`CalibratedClassifierCV`), monitoreo de *data drift* en las variables de entrada y seguimiento A/B del impacto real de las campañas de retención.
+
